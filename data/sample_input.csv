@@ -1,0 +1,4 @@
+internal_product_id,title,vendor,color,price,description,image_paths,sizes
+DRESS-001,Elegant Evening Gown,Oalan Boutique,Midnight Blue,120.00,A beautiful floor-length evening gown perfect for galas.,blue_front.jpg;blue_back.jpg,S;M;L
+DRESS-002,Summer Floral Midi,Oalan Boutique,Red Floral,45.00,Lightweight summer dress with a vibrant floral pattern.,red_front.jpg,M;L;XL
+DRESS-003,Cocktail Mini Dress,Oalan Boutique,Black,85.00,,black_front.jpg;black_side.jpg,S;M
